@@ -1,6 +1,6 @@
 **WIKI**
 
-[Introdução](https://github.com/fgmw-adsMack/App_FSL/wiki)
+[Home](https://github.com/fgmw-adsMack/App_FSL/wiki)
 
 **Documentação**
 
