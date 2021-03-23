@@ -1,5 +1,14 @@
 <br>
 
+| Nome      | TIA     | Polo |
+| :-------------: | :----------: | :-----------: |
+|  GABRIEL DINIZ MARTO | 19000741   | OSASCO    |
+| MANUEL ALEJANDRO MARTINEZ ESCALONA   | 19004869 | CAMPINAS  |
+| FABIANO BARROS DE BRITO  | 19002424 | HIGIENOPOLIS |
+| WILSON FERREIRA DIAS JUNIOR   | 19009836 | BRAS |
+
+<br>
+
 ## 1. Introdução
 
 A promoção do engajamento de colaboradores é fundamental para o desenvolvimento
