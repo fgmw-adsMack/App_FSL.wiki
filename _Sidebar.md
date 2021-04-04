@@ -8,4 +8,12 @@
 
 [Wireframes](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Wireframes%20%E2%80%93%20PR%20PROF%20ADS%20%E2%80%93%20Aula%202%20%E2%80%93%20Sintetize.pdf)
 
-[Diagram de dominio](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Diagrama%20Dominio%20%E2%80%93%20PR%20PROF%20ADS%20%E2%80%93%20Aula%202%20%E2%80%93%20Sintetize.pdf)
+[Diagrama de dominio](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Diagrama%20Dominio%20%E2%80%93%20PR%20PROF%20ADS%20%E2%80%93%20Aula%202%20%E2%80%93%20Sintetize.pdf)
+
+[Diagrama de classes](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Diagrama%20de%20classes%20%E2%80%93%20PR%20PROF%20ADS%20%E2%80%93%20Aula%203%20%E2%80%93%20Sintetize.pdf)
+
+[Diagramas de sequências](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Diagramas%20de%20sequ%C3%AAncia%20%E2%80%93%20PR%20PROF%20ADS%20%E2%80%93%20Aula%203%20%E2%80%93%20Sintetize.pdf)
+
+[Plano de testes](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Plano%20de%20testes%20%E2%80%93%20PR%20PROF%20ADS%20%E2%80%93%20Aula%203%20%E2%80%93%20Sintetize.pdf)
+
+
