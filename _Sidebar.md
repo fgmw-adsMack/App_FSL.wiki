@@ -19,3 +19,6 @@
 [Diagrama de Classes - versionamento GRASP e GOF](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Diagrama_de_classes_GRASP_e_GOF__%E2%80%93_PR_PROF_ADS_%E2%80%93_Aula_4_%E2%80%93_Sintetize.pdf)
 
 [Documento de arquitetura](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Arquitetura%20%20%E2%80%93%20%20PR_PROF_ADS%20%20%E2%80%93Aula_4%20%20%E2%80%93%20Sintetize.pdf)
+
+
+[Sprint de entrega]https://github.com/fgmw-adsMack/App_FSL/wiki/Sprint-de-entrega
