@@ -20,7 +20,7 @@
 
 [Documento de arquitetura](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Arquitetura%20%20%E2%80%93%20%20PR_PROF_ADS%20%20%E2%80%93Aula_4%20%20%E2%80%93%20Sintetize.pdf)
 
-[Plano Mestre de Testes](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Arquitetura%20%20%E2%80%93%20%20PR_PROF_ADS%20%20%E2%80%93Aula_4%20%20%E2%80%93%20Sintetize.pdf)
+[Plano Mestre de Testes](https://github.com/fgmw-adsMack/App_FSL_Documentation/blob/master/Documentacao/Plano%20Mestre%20de%20Testes%20FSL.pdf)
 
 
 
